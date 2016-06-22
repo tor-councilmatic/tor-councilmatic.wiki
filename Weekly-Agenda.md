@@ -1,7 +1,7 @@
 breakout = 90 minutes tops
 
 1. Intros & Attendance (2 min)
-1. Onboarding (3 min)
+1. Tool onboarding (3 min)
   * [Invite](http://civictechto-slack-invite.herokuapp.com/) to Slack.
   * Add to [#proj-councilmatic-dev](https://civictechto.slack.com/messages/proj-councilmatic-dev). Mention [#proj-councilmatic-ux](https://civictechto.slack.com/messages/proj-councilmatic-ux).
   * [Register](https://github.com/join) for GitHub.
