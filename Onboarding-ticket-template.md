@@ -2,5 +2,8 @@ This will be the text that we can copy into a new ticket, and assign it to the n
 
 --------------
 
-- [x] item 1
-- [ ] item 2
+- [x] Create GitHub account
+- [ ] Accept Councilmatic GitHub team invitation
+- [ ] get local Councilmatic development environment running
+- [ ] make your first PR to add yourself as a contributor on the README
+- [ ] blah blah blah
