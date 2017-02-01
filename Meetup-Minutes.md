@@ -1,4 +1,4 @@
-# Newer meetup notes are in our Google Drive (project folder)[https://drive.google.com/open?id=0B4iP5cIrj-wOYTdwS1M0dXdVMEk]
+# Newer meetup notes are in our Google Drive [project folder](https://drive.google.com/open?id=0B4iP5cIrj-wOYTdwS1M0dXdVMEk)
 
 ## June 21, 2016
 
